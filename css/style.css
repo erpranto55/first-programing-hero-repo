@@ -1,0 +1,30 @@
+.blog{
+    background-color: lightpink;
+
+}
+
+#second-blog{
+    background-color: lightblue;
+    /* display: none; */
+    /* visibility: hidden; */
+}
+
+#elite{
+    color: red;
+    border: 2px dotted black;
+    margin: 0px 5px 0px 5px;
+    text-decoration: underline;
+    /* display: block; */
+}
+
+h1{
+    text-decoration: underline;
+}
+
+h2{
+    text-decoration: underline;
+}
+
+li{
+    display: inline;
+}
